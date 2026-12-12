@@ -1,0 +1,83 @@
+{
+    "rule": "eval/prereg_fbcheck_baselines.md §2",
+    "n": 5150,
+    "files": 4475,
+    "n_keep_fb": 3520,
+    "voters": [
+        "gemma3-12b",
+        "gemma3-4b",
+        "qwen2.5-vl-3b",
+        "qwen2.5-vl-7b",
+        "qwen3-vl-4b",
+        "qwen3-vl-8b"
+    ],
+    "a_distribution": {
+        "0": 1216,
+        "1": 1204,
+        "2": 968,
+        "3": 791,
+        "4": 533,
+        "5": 237,
+        "6": 201
+    },
+    "rules": {
+        "FB-Check": {
+            "n_keep": 3520,
+            "keep_frac": 0.6835,
+            "gain_pp_perm": 7.05,
+            "gain_pp_approx": 7.03,
+            "perm_p": 0.0,
+            "mean_f1_kept": 0.3922,
+            "correct_label_harm_pct": 15.9,
+            "wrong_kept_pct": 55.9,
+            "keep_frac_violation": 0.628,
+            "keep_frac_normal": 0.739
+        },
+        "M1_a>=4": {
+            "n_keep": 971,
+            "keep_frac": 0.1885,
+            "gain_pp_perm": 19.6,
+            "gain_pp_approx": 19.55,
+            "perm_p": 0.0,
+            "mean_f1_kept": 0.5173,
+            "correct_label_harm_pct": 75.2,
+            "wrong_kept_pct": 14.2,
+            "keep_frac_violation": 0.184,
+            "keep_frac_normal": 0.193
+        },
+        "M2_top_a": {
+            "n_keep": 3520,
+            "keep_frac": 0.6835,
+            "gain_pp_perm": 1.8,
+            "gain_pp_approx": 1.8,
+            "perm_p": 0.001,
+            "mean_f1_kept": 0.3399,
+            "correct_label_harm_pct": 26.9,
+            "wrong_kept_pct": 64.6,
+            "keep_frac_violation": 0.647,
+            "keep_frac_normal": 0.72
+        },
+        "M3_top_jaccard": {
+            "n_keep": 3520,
+            "keep_frac": 0.6835,
+            "gain_pp_perm": 2.42,
+            "gain_pp_approx": 2.41,
+            "perm_p": 0.0,
+            "mean_f1_kept": 0.346,
+            "correct_label_harm_pct": 34.3,
+            "wrong_kept_pct": 70.4,
+            "keep_frac_violation": 0.717,
+            "keep_frac_normal": 0.65
+        }
+    },
+    "primary": {
+        "delta_gain_FB_minus_M2_pp": 5.23,
+        "ci95": [
+            2.88,
+            7.64
+        ],
+        "mde80_pp": 1.66,
+        "verdict": "FB-Check가 다수결 M2보다 낫다",
+        "report_only_FB_minus_M3_pp": 4.62
+    }
+}

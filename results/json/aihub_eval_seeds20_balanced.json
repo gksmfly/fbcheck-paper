@@ -1,0 +1,149 @@
+{
+    "rule": "eval/prereg_downstream_balanced.md",
+    "seeds": [
+        42,
+        7,
+        123,
+        11,
+        22,
+        33,
+        44,
+        55,
+        66,
+        77,
+        88,
+        99,
+        101,
+        202,
+        303,
+        404,
+        505,
+        606,
+        707,
+        808
+    ],
+    "n_balanced": {
+        "pos": 2575,
+        "neg": 2575,
+        "files": 4475
+    },
+    "balanced_D_minus_B": {
+        "auroc": {
+            "D": 0.7341,
+            "B": 0.7179,
+            "diff_pp": 1.62,
+            "ci95_pp": [
+                -0.33,
+                3.58
+            ],
+            "verdict": "미판정"
+        },
+        "fpr@80": {
+            "D": 0.5003,
+            "B": 0.5247,
+            "diff_pp": -2.44,
+            "ci95_pp": [
+                -5.81,
+                0.94
+            ],
+            "verdict": "미판정"
+        },
+        "deploy_recall": {
+            "D": 0.652,
+            "B": 0.6963,
+            "diff_pp": -4.43,
+            "ci95_pp": [
+                -7.48,
+                -1.37
+            ],
+            "verdict": "B 우위"
+        },
+        "deploy_fpr": {
+            "D": 0.2837,
+            "B": 0.3557,
+            "diff_pp": -7.2,
+            "ci95_pp": [
+                -11.69,
+                -2.71
+            ],
+            "verdict": "D 우위"
+        },
+        "article_f1": {
+            "D": 0.3289,
+            "B": 0.3554,
+            "diff_pp": -2.64,
+            "ci95_pp": [
+                -4.23,
+                -1.06
+            ],
+            "verdict": "B 우위"
+        }
+    },
+    "n_full": {
+        "pos": 2575,
+        "neg": 6097,
+        "files": 7805
+    },
+    "check_full_vs_saved": {
+        "auroc": {
+            "recomputed_pp": 1.5,
+            "saved_pp": 1.5,
+            "recomputed_ci": [
+                -0.41,
+                3.42
+            ],
+            "saved_ci": [
+                -0.41,
+                3.41
+            ]
+        },
+        "fpr@80": {
+            "recomputed_pp": -2.48,
+            "saved_pp": -2.47,
+            "recomputed_ci": [
+                -5.75,
+                0.79
+            ],
+            "saved_ci": [
+                -5.74,
+                0.8
+            ]
+        },
+        "deploy_recall": {
+            "recomputed_pp": -4.43,
+            "saved_pp": -4.43,
+            "recomputed_ci": [
+                -7.49,
+                -1.37
+            ],
+            "saved_ci": [
+                -7.49,
+                -1.37
+            ]
+        },
+        "deploy_fpr": {
+            "recomputed_pp": -7.06,
+            "saved_pp": -7.07,
+            "recomputed_ci": [
+                -11.43,
+                -2.7
+            ],
+            "saved_ci": [
+                -11.44,
+                -2.7
+            ]
+        },
+        "article_f1": {
+            "recomputed_pp": -2.64,
+            "saved_pp": -2.65,
+            "recomputed_ci": [
+                -4.22,
+                -1.07
+            ],
+            "saved_ci": [
+                -4.22,
+                -1.08
+            ]
+        }
+    }
+}

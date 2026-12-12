@@ -1,0 +1,106 @@
+{
+    "rule": "eval/paper_plan.md §7-28",
+    "n": {
+        "records": 2058,
+        "scored_records": 2040,
+        "errors": 18,
+        "violations": 1023,
+        "fair": 1017,
+        "forward_nonempty": 1155,
+        "clean": 1806
+    },
+    "★_P1_stratified": {
+        "n_labeled": 1155,
+        "n_kept_labeled": 1004,
+        "f1_kept_pp": 74.39,
+        "f1_random_stratified_pp": 72.22,
+        "gain_pp": 2.17,
+        "perm_p_one_sided": 0.0,
+        "mde80_pp": 1.27,
+        "n_strata": 24
+    },
+    "verdict": "UNFAIR-ToS에서도 FB-Check 효과 확인(사전 기준: gain>0 · p<0.01)",
+    "dataset_consistency_by_split": {
+        "gain_pp_by_split": {
+            "train": 1.48,
+            "validation": 2.61,
+            "test": 2.72
+        },
+        "same_sign_all_splits": true
+    },
+    "P2_simple_random": {
+        "n_keep": 1806,
+        "f1_kept_pp": 74.39,
+        "f1_random_pp": 72.15,
+        "gain_pp": 2.24,
+        "perm_p": 0.0
+    },
+    "bootstrap_ci95_pp_sentence_level": [
+        1.2,
+        3.23
+    ],
+    "constant_baseline": {
+        "constant_category": "Limitation of liability",
+        "constant_f1_pos_pp": 27.86,
+        "forward_f1_pos_all_pp(empty=0)": 81.45,
+        "forward_f1_pos_labeled_only_pp": 90.28,
+        "forward_below_constant": false
+    },
+    "fp_labels": {
+        "n_fair_with_label": 232,
+        "removed_pct": 19.8,
+        "n_violation_with_label": 923,
+        "violation_labels_removed_pct": 11.4
+    },
+    "noise_reasons": {
+        "label_mismatch": 111,
+        "snippet_not_found": 89,
+        "article_mismatch": 34
+    },
+    "tradeoff_violations_only": {
+        "no_filter_f1_pp": 81.45,
+        "filter_as_empty_f1_pp": 73.01,
+        "no_filter": {
+            "precision_pp": 87.1,
+            "recall_pp": 81.2
+        },
+        "filter_as_empty": {
+            "precision_pp": 87.8,
+            "recall_pp": 72.4
+        }
+    },
+    "per_category": {
+        "Limitation of liability": {
+            "n_forward": 355,
+            "clean_pct": 82.0
+        },
+        "Unilateral termination": {
+            "n_forward": 159,
+            "clean_pct": 89.9
+        },
+        "Unilateral change": {
+            "n_forward": 233,
+            "clean_pct": 90.1
+        },
+        "Content removal": {
+            "n_forward": 119,
+            "clean_pct": 84.0
+        },
+        "Contract by using": {
+            "n_forward": 146,
+            "clean_pct": 91.8
+        },
+        "Choice of law": {
+            "n_forward": 71,
+            "clean_pct": 85.9
+        },
+        "Jurisdiction": {
+            "n_forward": 87,
+            "clean_pct": 88.5
+        },
+        "Arbitration": {
+            "n_forward": 121,
+            "clean_pct": 86.0
+        }
+    }
+}

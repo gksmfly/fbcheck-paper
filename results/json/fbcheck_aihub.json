@@ -1,0 +1,52 @@
+{
+    "rule": "eval/paper_plan.md §7-14",
+    "n": {
+        "total": 5150,
+        "violations": 2575,
+        "fair": 2575,
+        "forward_nonempty": 2584,
+        "clean": 3520,
+        "errors": 21
+    },
+    "★_main_kept_vs_random": {
+        "n_pop": 5150,
+        "n_keep": 3520,
+        "n_scored_kept": 1051,
+        "f1_all_pp": 32.19,
+        "f1_kept_pp": 39.22,
+        "f1_random_pp": 32.18,
+        "gain_pp": 7.04,
+        "perm_p": 0.0,
+        "mde80_pp": 1.62
+    },
+    "verdict": "FB-Check 효과 확인 (조항 단위 전문가 정답, Qwen)",
+    "②_violations_only": {
+        "n_pop": 2575,
+        "n_keep": 1616,
+        "n_scored_kept": 807,
+        "f1_all_pp": 48.72,
+        "f1_kept_pp": 51.08,
+        "f1_random_pp": 48.73,
+        "gain_pp": 2.36,
+        "perm_p": 0.0021,
+        "mde80_pp": 2.29
+    },
+    "①_false_positive_labels": {
+        "n_fair_with_label": 877,
+        "removed_by_fbcheck_pct": 72.2,
+        "n_violation_with_label": 1707,
+        "violation_labels_removed_pct": 52.7,
+        "overall_removed_pct": 59.3
+    },
+    "③_noise_reasons": {
+        "label_mismatch": 1142,
+        "snippet_not_found": 230,
+        "forward_parse": 20,
+        "article_mismatch": 237,
+        "verify_parse": 1
+    },
+    "④_gold_style_violations": {
+        "no_filter_f1_pp": 32.3,
+        "fbcheck_as_empty_f1_pp": 16.01
+    }
+}

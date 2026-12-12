@@ -1,0 +1,33 @@
+{
+    "rule": "eval/paper_plan.md §7-20",
+    "n": 4465,
+    "n_clean": 3352,
+    "n_empty_clean": 1960,
+    "n_flagged": 576,
+    "flag_ftc_pp": 13.54,
+    "style_baseline_ftc_pp": 55.9,
+    "base_rate_ftc_pp": 16.79,
+    "주_encoder_minus_style_pp": -42.36,
+    "주_ci95_pp": [
+        -59.39,
+        -28.86
+    ],
+    "주_pass": false,
+    "보조_encoder_minus_base_ci95_pp": [
+        -7.97,
+        2.62
+    ],
+    "보조_pass": false,
+    "P1_fbcheck": {
+        "false_alarm_std_pp": 9.79,
+        "missed_ftc_pp": 21.31,
+        "error_pp": 15.1
+    },
+    "P2_plus_recall_check": {
+        "false_alarm_std_pp": 37.33,
+        "missed_ftc_pp": 16.26,
+        "error_pp": 27.63
+    },
+    "encoder_flag_rate_all_pp": 59.04,
+    "verdict": "미판정 — 출처 문체로 설명될 수 있음"
+}

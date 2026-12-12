@@ -1,0 +1,131 @@
+{
+    "rule": "eval/paper_plan.md §7-19",
+    "n_rows": 2571,
+    "n_violation": 1245,
+    "primary": {
+        "cache": "CNA_s7",
+        "pipelines": {
+            "P0": {
+                "kept": 2571,
+                "error_pp": 33.64,
+                "false_alarm_pp": 33.94,
+                "missed_pp": 33.33
+            },
+            "P1": {
+                "kept": 1763,
+                "error_pp": 28.76,
+                "false_alarm_pp": 12.74,
+                "missed_pp": 48.85
+            },
+            "P2": {
+                "kept": 1763,
+                "error_pp": 21.27,
+                "false_alarm_pp": 13.56,
+                "missed_pp": 30.95
+            }
+        },
+        "주_P2_minus_P1_error_pp": -7.49,
+        "주_ci95_pp": [
+            -8.93,
+            -6.02
+        ],
+        "주_pass": true,
+        "보조_flag_precision_pp": 94.59,
+        "보조_base_rate_pp": 30.86,
+        "보조_precision_minus_base_ci95_pp": [
+            59.22,
+            68.05
+        ],
+        "보조_pass": true,
+        "n_empty_kept": 1238,
+        "n_flagged": 148,
+        "recovered_missed": 140,
+        "missed_total_in_P1": 382,
+        "new_false_alarms": 8
+    },
+    "other_seeds": {
+        "CNA_s42": {
+            "cache": "CNA_s42",
+            "pipelines": {
+                "P0": {
+                    "kept": 2571,
+                    "error_pp": 33.64,
+                    "false_alarm_pp": 33.94,
+                    "missed_pp": 33.33
+                },
+                "P1": {
+                    "kept": 1763,
+                    "error_pp": 28.76,
+                    "false_alarm_pp": 12.74,
+                    "missed_pp": 48.85
+                },
+                "P2": {
+                    "kept": 1763,
+                    "error_pp": 23.14,
+                    "false_alarm_pp": 13.97,
+                    "missed_pp": 34.65
+                }
+            },
+            "주_P2_minus_P1_error_pp": -5.62,
+            "주_ci95_pp": [
+                -6.89,
+                -4.35
+            ],
+            "주_pass": true,
+            "보조_flag_precision_pp": 90.24,
+            "보조_base_rate_pp": 30.86,
+            "보조_precision_minus_base_ci95_pp": [
+                53.65,
+                64.9
+            ],
+            "보조_pass": true,
+            "n_empty_kept": 1238,
+            "n_flagged": 123,
+            "recovered_missed": 111,
+            "missed_total_in_P1": 382,
+            "new_false_alarms": 12
+        },
+        "CNA_s123": {
+            "cache": "CNA_s123",
+            "pipelines": {
+                "P0": {
+                    "kept": 2571,
+                    "error_pp": 33.64,
+                    "false_alarm_pp": 33.94,
+                    "missed_pp": 33.33
+                },
+                "P1": {
+                    "kept": 1763,
+                    "error_pp": 28.76,
+                    "false_alarm_pp": 12.74,
+                    "missed_pp": 48.85
+                },
+                "P2": {
+                    "kept": 1763,
+                    "error_pp": 21.21,
+                    "false_alarm_pp": 16.41,
+                    "missed_pp": 27.24
+                }
+            },
+            "주_P2_minus_P1_error_pp": -7.54,
+            "주_ci95_pp": [
+                -9.23,
+                -5.85
+            ],
+            "주_pass": true,
+            "보조_flag_precision_pp": 82.44,
+            "보조_base_rate_pp": 30.86,
+            "보조_precision_minus_base_ci95_pp": [
+                46.39,
+                56.61
+            ],
+            "보조_pass": true,
+            "n_empty_kept": 1238,
+            "n_flagged": 205,
+            "recovered_missed": 169,
+            "missed_total_in_P1": 382,
+            "new_false_alarms": 36
+        }
+    },
+    "verdict": "누락 검사가 데이터 오류를 줄인다 · 교차 확인이 무작위 이상"
+}

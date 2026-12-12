@@ -1,0 +1,40 @@
+{
+    "rule": "majority_baseline.py와 같은 로직, 파싱 실패(ERROR) 제외",
+    "n": 5129,
+    "n_excluded_error": 21,
+    "n_keep_fb": 3520,
+    "rules": {
+        "FB-Check": {
+            "n_keep": 3520,
+            "gain_pp_perm": 7.07,
+            "gain_pp_group": 7.03,
+            "correct_label_harm_pct": 15.6
+        },
+        "M1_a>=4": {
+            "n_keep": 971,
+            "gain_pp_perm": 19.61,
+            "gain_pp_group": 19.55,
+            "correct_label_harm_pct": 75.1
+        },
+        "M2_top_a": {
+            "n_keep": 3520,
+            "gain_pp_perm": 1.89,
+            "gain_pp_group": 1.9,
+            "correct_label_harm_pct": 27.4
+        },
+        "M3_top_jaccard": {
+            "n_keep": 3520,
+            "gain_pp_perm": 2.36,
+            "gain_pp_group": 2.39,
+            "correct_label_harm_pct": 34.1
+        }
+    },
+    "primary": {
+        "delta_gain_FB_minus_M2_pp": 5.14,
+        "ci95": [
+            2.75,
+            7.56
+        ],
+        "ci_unit": "문서 군집 부트스트랩"
+    }
+}

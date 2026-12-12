@@ -1,0 +1,29 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ===== 비밀값 =====
+.env
+.env.*
+*.key
+
+# ===== 오픈 금지·제외 대상 =====
+# AI Hub 원자료·라벨·색인은 공개하지 않는다(이용 조건). 사용자가 직접 받아 data/ 아래에 둔다. data/ 전체는 추적하지 않는다(원자료·원본 판정 파일·로그).
+data/*
+!data/.gitkeep
+# 모델 가중치, 투표자 원출력(약관 확인 전)
+models/
+*.safetensors
+*.gguf
+e9_raw*/
+
+# ===== 로그·IDE =====
+logs/
+.idea/
+.vscode/
+temp/

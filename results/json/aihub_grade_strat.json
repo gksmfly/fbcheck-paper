@@ -1,0 +1,56 @@
+{
+    "status": "사후·탐색 분석(사전 등록 아님). 원 계산 코드 부재 → 정의 복원본",
+    "definition": "층 = forward 위험 등급(f_label), 점수 대상 = forward 비어 있지 않은 레코드, 층마다 CLEAN 개수만큼 무작위로 남김(10,000회), 추정량은 §7-28 stratified_gain",
+    "seed": 42,
+    "raw_sha256": "8166c2b5a4a90eb1928808101b3590f7d0a67980a953c310812b0744b9fc4152",
+    "n_rows": 5150,
+    "p_precision_check": {
+        "p_first_10000": 0.0012,
+        "p_200000": 0.00126,
+        "p_range_over_20_blocks": [
+            0.0004,
+            0.0021
+        ],
+        "mc_se_of_10000_draw_p": 0.00035,
+        "reported_before": 0.0006
+    },
+    "aggregation": "점수 = 레코드별 조 집합 F1(forward 비어 있으면 점수화 제외), 층 내 평균 F1을 남긴 수로 가중, 단측(무작위 ≥ 남긴 라벨) 순열 p",
+    "missing_handling": "forward가 빈 레코드는 모집단·점수 모두에서 제외, ERROR 21건은 forward가 비어 자동 제외",
+    "n_error_rows": 21,
+    "result": {
+        "n_labeled": 2584,
+        "n_kept_labeled": 1051,
+        "f1_kept_pp": 39.22,
+        "f1_random_stratified_pp": 36.31,
+        "gain_pp": 2.91,
+        "perm_p_one_sided": 0.0012,
+        "mde80_pp": 2.7,
+        "n_strata": 3
+    },
+    "strata": {
+        "High": {
+            "n_labeled": 1375,
+            "n_kept": 725,
+            "f1_kept_pp": 44.18,
+            "f1_stratum_mean_pp": 43.88
+        },
+        "Medium": {
+            "n_labeled": 917,
+            "n_kept": 265,
+            "f1_kept_pp": 30.54,
+            "f1_stratum_mean_pp": 21.47
+        },
+        "Low": {
+            "n_labeled": 292,
+            "n_kept": 61,
+            "f1_kept_pp": 18.03,
+            "f1_stratum_mean_pp": 10.79
+        }
+    },
+    "reported_before": {
+        "f1_kept_pp": 39.2,
+        "f1_random_pp": 36.3,
+        "gain_pp": 2.9,
+        "perm_p": 0.0006
+    }
+}
