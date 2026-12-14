@@ -47,5 +47,5 @@
 
     ```
     1) data/의 집계 파일을 results/json으로 모음 (원자료가 없으면 건너뜀)
-    2) results/csv: table3~7, downstream_balanced / results/figures: fig1_pipeline, fig2_gain_forest
+    2) results/csv: table3~7, downstream_balanced / results/figures: fig2_gain_forest (그림 1 흐름도는 손으로 그린 그림이라 포함하지 않음)
     ```

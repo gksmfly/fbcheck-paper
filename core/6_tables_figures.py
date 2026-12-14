@@ -1,6 +1,6 @@
 """6단계. 논문의 표와 그림을 results/에서 만든다. CPU만 쓰고 원자료가 필요 없다.
 data/에 1~5단계 출력이 있으면 집계 파일을 results/json으로 먼저 모은 뒤, results/json에서 표(csv)와 그림(png)을 만든다.
-출력: results/csv/table3~7, downstream_balanced.csv, results/figures/fig1_pipeline.png, fig2_gain_forest.png
+출력: results/csv/table3~7, downstream_balanced.csv, results/figures/fig2_gain_forest.png
 """
 import argparse
 import sys
